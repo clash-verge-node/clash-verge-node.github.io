@@ -1,4 +1,4 @@
-# 「12月21日」最高速度22M/S，2026年Clash Verge Node每天更新免费节点订阅链接  更新时间 2026-12-21 12:14:14
+# 「12月30日」最高速度21.6M/S，2026年Clash Verge Node每天更新免费节点订阅链接  更新时间 2026-12-30 10:08:43
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://clash-verge-node.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://clash-verge-node.github.io/uploads/2026/12/0-20261221.yaml
-- https://clash-verge-node.github.io/uploads/2026/12/1-20261221.yaml
-- https://clash-verge-node.github.io/uploads/2026/12/2-20261221.yaml
-- https://clash-verge-node.github.io/uploads/2026/12/3-20261221.yaml
-- https://clash-verge-node.github.io/uploads/2026/12/4-20261221.yaml
+- https://clash-verge-node.github.io/uploads/2026/12/0-20261230.yaml
+- https://clash-verge-node.github.io/uploads/2026/12/1-20261230.yaml
+- https://clash-verge-node.github.io/uploads/2026/12/2-20261230.yaml
+- https://clash-verge-node.github.io/uploads/2026/12/3-20261230.yaml
+- https://clash-verge-node.github.io/uploads/2026/12/4-20261230.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://clash-verge-node.github.io/uploads/2026/12/0-20261221.txt
-- https://clash-verge-node.github.io/uploads/2026/12/1-20261221.txt
-- https://clash-verge-node.github.io/uploads/2026/12/2-20261221.txt
-- https://clash-verge-node.github.io/uploads/2026/12/3-20261221.txt
-- https://clash-verge-node.github.io/uploads/2026/12/4-20261221.txt
+- https://clash-verge-node.github.io/uploads/2026/12/0-20261230.txt
+- https://clash-verge-node.github.io/uploads/2026/12/1-20261230.txt
+- https://clash-verge-node.github.io/uploads/2026/12/2-20261230.txt
+- https://clash-verge-node.github.io/uploads/2026/12/3-20261230.txt
+- https://clash-verge-node.github.io/uploads/2026/12/4-20261230.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://clash-verge-node.github.io/uploads/2026/12/20261221.json
+- https://clash-verge-node.github.io/uploads/2026/12/20261230.json
 
 ## 更多Clash节点订阅 ：
 
